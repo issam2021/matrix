@@ -57,7 +57,6 @@ Status: 🟡 In Development
 
 ### ⛓️ [Farcaster Airdrop Checker](https://github.com/Matrix-nakamoto/fc-airdrop-checker)
 > A Farcaster Mini App to check airdrop eligibility onchain
-
 ```
 Stack: Next.js · TypeScript · Farcaster Frame SDK · Viem
 Status: 🟠 Coming Soon
